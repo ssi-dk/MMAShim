@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "supplying_lab": "RESlab",
+    "surveillance_id": "CPO-2026-0123",
+    "declared_organism": "K. pneumoniae",
+    "rMLST": {
+        "match": "Escherichia coli",
+        "rank": "Species",
+        "percentage": "81.2"
+    },
+    "read_paths": ["/path/to/reads/fq.fw.gz", "/path/to/reads/fq.rv.gz"],
+    "assembly_path": "/path/to/asm/contigs.fna"
+}

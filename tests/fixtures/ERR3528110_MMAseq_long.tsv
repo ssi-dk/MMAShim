@@ -1,0 +1,450 @@
+Sample	Module	File	Row	Column	Value
+observed	resfinder	resfinder_shovill.tsv	1	Resistance gene	aadA1
+observed	resfinder	resfinder_shovill.tsv	2	Resistance gene	sul1
+observed	resfinder	resfinder_shovill.tsv	3	Resistance gene	dfrA1
+observed	resfinder	resfinder_shovill.tsv	4	Resistance gene	dfrA1
+observed	resfinder	resfinder_shovill.tsv	5	Resistance gene	dfrA1
+observed	resfinder	resfinder_shovill.tsv	1	Identity	100.0
+observed	resfinder	resfinder_shovill.tsv	2	Identity	100.0
+observed	resfinder	resfinder_shovill.tsv	3	Identity	99.79
+observed	resfinder	resfinder_shovill.tsv	4	Identity	99.79
+observed	resfinder	resfinder_shovill.tsv	5	Identity	99.79
+observed	resfinder	resfinder_shovill.tsv	1	Alignment Length/Gene Length	792/792
+observed	resfinder	resfinder_shovill.tsv	2	Alignment Length/Gene Length	840/840
+observed	resfinder	resfinder_shovill.tsv	3	Alignment Length/Gene Length	474/474
+observed	resfinder	resfinder_shovill.tsv	4	Alignment Length/Gene Length	474/474
+observed	resfinder	resfinder_shovill.tsv	5	Alignment Length/Gene Length	474/474
+observed	resfinder	resfinder_shovill.tsv	1	Coverage	100.0
+observed	resfinder	resfinder_shovill.tsv	2	Coverage	100.0
+observed	resfinder	resfinder_shovill.tsv	3	Coverage	100.0
+observed	resfinder	resfinder_shovill.tsv	4	Coverage	100.0
+observed	resfinder	resfinder_shovill.tsv	5	Coverage	100.0
+observed	resfinder	resfinder_shovill.tsv	1	Position in reference	1..792
+observed	resfinder	resfinder_shovill.tsv	2	Position in reference	1..840
+observed	resfinder	resfinder_shovill.tsv	3	Position in reference	1..474
+observed	resfinder	resfinder_shovill.tsv	4	Position in reference	1..474
+observed	resfinder	resfinder_shovill.tsv	5	Position in reference	1..474
+observed	resfinder	resfinder_shovill.tsv	1	Contig	contig00017 len=82506 cov=60.1 corr=0 origname=NODE_17_length_82506_cov_60.090229_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	resfinder	resfinder_shovill.tsv	2	Contig	contig00017 len=82506 cov=60.1 corr=0 origname=NODE_17_length_82506_cov_60.090229_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	resfinder	resfinder_shovill.tsv	3	Contig	contig00017 len=82506 cov=60.1 corr=0 origname=NODE_17_length_82506_cov_60.090229_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	resfinder	resfinder_shovill.tsv	4	Contig	contig00017 len=82506 cov=60.1 corr=0 origname=NODE_17_length_82506_cov_60.090229_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	resfinder	resfinder_shovill.tsv	5	Contig	contig00017 len=82506 cov=60.1 corr=0 origname=NODE_17_length_82506_cov_60.090229_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	resfinder	resfinder_shovill.tsv	1	Position in contig	9709..10500
+observed	resfinder	resfinder_shovill.tsv	2	Position in contig	8365..9204
+observed	resfinder	resfinder_shovill.tsv	3	Position in contig	10531..11004
+observed	resfinder	resfinder_shovill.tsv	4	Position in contig	10531..11004
+observed	resfinder	resfinder_shovill.tsv	5	Position in contig	10531..11004
+observed	resfinder	resfinder_shovill.tsv	1	Phenotype	Spectinomycin, Streptomycin
+observed	resfinder	resfinder_shovill.tsv	2	Phenotype	Sulfamethoxazole
+observed	resfinder	resfinder_shovill.tsv	3	Phenotype	Trimethoprim
+observed	resfinder	resfinder_shovill.tsv	4	Phenotype	Trimethoprim
+observed	resfinder	resfinder_shovill.tsv	5	Phenotype	Trimethoprim
+observed	resfinder	resfinder_shovill.tsv	1	Accession no.	JX185132
+observed	resfinder	resfinder_shovill.tsv	2	Accession no.	U12338
+observed	resfinder	resfinder_shovill.tsv	3	Accession no.	AF203818
+observed	resfinder	resfinder_shovill.tsv	4	Accession no.	AJ238350
+observed	resfinder	resfinder_shovill.tsv	5	Accession no.	X00926
+observed	plasmidfinder	plasmidfinder_UnkwnAsmblr.tsv	1	Database	enterobacteriales
+observed	plasmidfinder	plasmidfinder_UnkwnAsmblr.tsv	1	Plasmid	IncI1-I(Alpha)
+observed	plasmidfinder	plasmidfinder_UnkwnAsmblr.tsv	1	Identity	100.0
+observed	plasmidfinder	plasmidfinder_UnkwnAsmblr.tsv	1	Query / Template length	142 / 142
+observed	plasmidfinder	plasmidfinder_UnkwnAsmblr.tsv	1	Contig	contig00027 len=20677 cov=58.3 corr=0 origname=NODE_27_length_20677_cov_58.312360_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	plasmidfinder	plasmidfinder_UnkwnAsmblr.tsv	1	Position in contig	3801..3942
+observed	plasmidfinder	plasmidfinder_UnkwnAsmblr.tsv	1	Note	
+observed	plasmidfinder	plasmidfinder_UnkwnAsmblr.tsv	1	Accession number	AP005147
+observed	virulencefinder	virulencefinder_shovill.tsv	1	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	2	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	3	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	4	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	5	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	6	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	7	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	8	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	9	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	10	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	11	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	12	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	13	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	14	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	15	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	16	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	17	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	18	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	19	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	20	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	21	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	22	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	23	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	24	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	25	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	26	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	27	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	28	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	29	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	30	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	31	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	32	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	33	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	34	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	35	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	36	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	37	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	38	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	39	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	40	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	41	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	42	Database	virulence_ecoli
+observed	virulencefinder	virulencefinder_shovill.tsv	1	Virulence factor	AslA
+observed	virulencefinder	virulencefinder_shovill.tsv	2	Virulence factor	cdt-IVB
+observed	virulencefinder	virulencefinder_shovill.tsv	3	Virulence factor	cea
+observed	virulencefinder	virulencefinder_shovill.tsv	4	Virulence factor	chuA
+observed	virulencefinder	virulencefinder_shovill.tsv	5	Virulence factor	cib
+observed	virulencefinder	virulencefinder_shovill.tsv	6	Virulence factor	clbB
+observed	virulencefinder	virulencefinder_shovill.tsv	7	Virulence factor	cnf1
+observed	virulencefinder	virulencefinder_shovill.tsv	8	Virulence factor	csgA
+observed	virulencefinder	virulencefinder_shovill.tsv	9	Virulence factor	fdeC
+observed	virulencefinder	virulencefinder_shovill.tsv	10	Virulence factor	fimH
+observed	virulencefinder	virulencefinder_shovill.tsv	11	Virulence factor	focC
+observed	virulencefinder	virulencefinder_shovill.tsv	12	Virulence factor	fyuA
+observed	virulencefinder	virulencefinder_shovill.tsv	13	Virulence factor	gad
+observed	virulencefinder	virulencefinder_shovill.tsv	14	Virulence factor	gad
+observed	virulencefinder	virulencefinder_shovill.tsv	15	Virulence factor	hlyA
+observed	virulencefinder	virulencefinder_shovill.tsv	16	Virulence factor	hra
+observed	virulencefinder	virulencefinder_shovill.tsv	17	Virulence factor	iroN
+observed	virulencefinder	virulencefinder_shovill.tsv	18	Virulence factor	irp2
+observed	virulencefinder	virulencefinder_shovill.tsv	19	Virulence factor	iss
+observed	virulencefinder	virulencefinder_shovill.tsv	20	Virulence factor	kpsE
+observed	virulencefinder	virulencefinder_shovill.tsv	21	Virulence factor	kpsMII_K23
+observed	virulencefinder	virulencefinder_shovill.tsv	22	Virulence factor	mchB
+observed	virulencefinder	virulencefinder_shovill.tsv	23	Virulence factor	mchC
+observed	virulencefinder	virulencefinder_shovill.tsv	24	Virulence factor	mchF
+observed	virulencefinder	virulencefinder_shovill.tsv	25	Virulence factor	nlpI
+observed	virulencefinder	virulencefinder_shovill.tsv	26	Virulence factor	ompT
+observed	virulencefinder	virulencefinder_shovill.tsv	27	Virulence factor	ompT
+observed	virulencefinder	virulencefinder_shovill.tsv	28	Virulence factor	papA_F12
+observed	virulencefinder	virulencefinder_shovill.tsv	29	Virulence factor	papC
+observed	virulencefinder	virulencefinder_shovill.tsv	30	Virulence factor	pic
+observed	virulencefinder	virulencefinder_shovill.tsv	31	Virulence factor	sfaD
+observed	virulencefinder	virulencefinder_shovill.tsv	32	Virulence factor	sitA
+observed	virulencefinder	virulencefinder_shovill.tsv	33	Virulence factor	terC
+observed	virulencefinder	virulencefinder_shovill.tsv	34	Virulence factor	terC
+observed	virulencefinder	virulencefinder_shovill.tsv	35	Virulence factor	usp
+observed	virulencefinder	virulencefinder_shovill.tsv	36	Virulence factor	vat
+observed	virulencefinder	virulencefinder_shovill.tsv	37	Virulence factor	yehA
+observed	virulencefinder	virulencefinder_shovill.tsv	38	Virulence factor	yehB
+observed	virulencefinder	virulencefinder_shovill.tsv	39	Virulence factor	yehC
+observed	virulencefinder	virulencefinder_shovill.tsv	40	Virulence factor	yehD
+observed	virulencefinder	virulencefinder_shovill.tsv	41	Virulence factor	yfcV
+observed	virulencefinder	virulencefinder_shovill.tsv	42	Virulence factor	yghJ
+observed	virulencefinder	virulencefinder_shovill.tsv	1	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	2	Identity	99.88
+observed	virulencefinder	virulencefinder_shovill.tsv	3	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	4	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	5	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	6	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	7	Identity	99.97
+observed	virulencefinder	virulencefinder_shovill.tsv	8	Identity	91.5
+observed	virulencefinder	virulencefinder_shovill.tsv	9	Identity	91.23
+observed	virulencefinder	virulencefinder_shovill.tsv	10	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	11	Identity	99.57
+observed	virulencefinder	virulencefinder_shovill.tsv	12	Identity	99.95
+observed	virulencefinder	virulencefinder_shovill.tsv	13	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	14	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	15	Identity	99.97
+observed	virulencefinder	virulencefinder_shovill.tsv	16	Identity	99.87
+observed	virulencefinder	virulencefinder_shovill.tsv	17	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	18	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	19	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	20	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	21	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	22	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	23	Identity	99.94
+observed	virulencefinder	virulencefinder_shovill.tsv	24	Identity	99.38
+observed	virulencefinder	virulencefinder_shovill.tsv	25	Identity	99.88
+observed	virulencefinder	virulencefinder_shovill.tsv	26	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	27	Identity	93.21
+observed	virulencefinder	virulencefinder_shovill.tsv	28	Identity	99.01
+observed	virulencefinder	virulencefinder_shovill.tsv	29	Identity	99.64
+observed	virulencefinder	virulencefinder_shovill.tsv	30	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	31	Identity	99.78
+observed	virulencefinder	virulencefinder_shovill.tsv	32	Identity	99.89
+observed	virulencefinder	virulencefinder_shovill.tsv	33	Identity	99.86
+observed	virulencefinder	virulencefinder_shovill.tsv	34	Identity	97.49
+observed	virulencefinder	virulencefinder_shovill.tsv	35	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	36	Identity	99.98
+observed	virulencefinder	virulencefinder_shovill.tsv	37	Identity	97.29
+observed	virulencefinder	virulencefinder_shovill.tsv	38	Identity	96.65
+observed	virulencefinder	virulencefinder_shovill.tsv	39	Identity	96.3
+observed	virulencefinder	virulencefinder_shovill.tsv	40	Identity	95.21
+observed	virulencefinder	virulencefinder_shovill.tsv	41	Identity	100.0
+observed	virulencefinder	virulencefinder_shovill.tsv	42	Identity	91.56
+observed	virulencefinder	virulencefinder_shovill.tsv	1	Query / Template length	1656 / 1656
+observed	virulencefinder	virulencefinder_shovill.tsv	2	Query / Template length	822 / 822
+observed	virulencefinder	virulencefinder_shovill.tsv	3	Query / Template length	240 / 240
+observed	virulencefinder	virulencefinder_shovill.tsv	4	Query / Template length	1983 / 1983
+observed	virulencefinder	virulencefinder_shovill.tsv	5	Query / Template length	1881 / 1881
+observed	virulencefinder	virulencefinder_shovill.tsv	6	Query / Template length	9621 / 9621
+observed	virulencefinder	virulencefinder_shovill.tsv	7	Query / Template length	3045 / 3045
+observed	virulencefinder	virulencefinder_shovill.tsv	8	Query / Template length	459 / 456
+observed	virulencefinder	virulencefinder_shovill.tsv	9	Query / Template length	4217 / 4254
+observed	virulencefinder	virulencefinder_shovill.tsv	10	Query / Template length	489 / 489
+observed	virulencefinder	virulencefinder_shovill.tsv	11	Query / Template length	696 / 696
+observed	virulencefinder	virulencefinder_shovill.tsv	12	Query / Template length	2022 / 2022
+observed	virulencefinder	virulencefinder_shovill.tsv	13	Query / Template length	1401 / 1401
+observed	virulencefinder	virulencefinder_shovill.tsv	14	Query / Template length	1401 / 1401
+observed	virulencefinder	virulencefinder_shovill.tsv	15	Query / Template length	3075 / 3075
+observed	virulencefinder	virulencefinder_shovill.tsv	16	Query / Template length	741 / 741
+observed	virulencefinder	virulencefinder_shovill.tsv	17	Query / Template length	2178 / 2178
+observed	virulencefinder	virulencefinder_shovill.tsv	18	Query / Template length	6108 / 6108
+observed	virulencefinder	virulencefinder_shovill.tsv	19	Query / Template length	342 / 342
+observed	virulencefinder	virulencefinder_shovill.tsv	20	Query / Template length	1149 / 1149
+observed	virulencefinder	virulencefinder_shovill.tsv	21	Query / Template length	777 / 777
+observed	virulencefinder	virulencefinder_shovill.tsv	22	Query / Template length	294 / 294
+observed	virulencefinder	virulencefinder_shovill.tsv	23	Query / Template length	1551 / 1551
+observed	virulencefinder	virulencefinder_shovill.tsv	24	Query / Template length	2107 / 2115
+observed	virulencefinder	virulencefinder_shovill.tsv	25	Query / Template length	801 / 885
+observed	virulencefinder	virulencefinder_shovill.tsv	26	Query / Template length	954 / 954
+observed	virulencefinder	virulencefinder_shovill.tsv	27	Query / Template length	957 / 954
+observed	virulencefinder	virulencefinder_shovill.tsv	28	Query / Template length	504 / 504
+observed	virulencefinder	virulencefinder_shovill.tsv	29	Query / Template length	2520 / 2520
+observed	virulencefinder	virulencefinder_shovill.tsv	30	Query / Template length	4116 / 4116
+observed	virulencefinder	virulencefinder_shovill.tsv	31	Query / Template length	447 / 447
+observed	virulencefinder	virulencefinder_shovill.tsv	32	Query / Template length	915 / 915
+observed	virulencefinder	virulencefinder_shovill.tsv	33	Query / Template length	714 / 714
+observed	virulencefinder	virulencefinder_shovill.tsv	34	Query / Template length	958 / 966
+observed	virulencefinder	virulencefinder_shovill.tsv	35	Query / Template length	1782 / 1782
+observed	virulencefinder	virulencefinder_shovill.tsv	36	Query / Template length	4132 / 4131
+observed	virulencefinder	virulencefinder_shovill.tsv	37	Query / Template length	1035 / 1035
+observed	virulencefinder	virulencefinder_shovill.tsv	38	Query / Template length	2481 / 2481
+observed	virulencefinder	virulencefinder_shovill.tsv	39	Query / Template length	675 / 675
+observed	virulencefinder	virulencefinder_shovill.tsv	40	Query / Template length	543 / 543
+observed	virulencefinder	virulencefinder_shovill.tsv	41	Query / Template length	567 / 567
+observed	virulencefinder	virulencefinder_shovill.tsv	42	Query / Template length	4574 / 4569
+observed	virulencefinder	virulencefinder_shovill.tsv	1	Contig	contig00013 len=113512 cov=36.8 corr=0 origname=NODE_13_length_113512_cov_36.842607_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	2	Contig	contig00020 len=41755 cov=26.1 corr=0 origname=NODE_20_length_41755_cov_26.138969_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	3	Contig	contig00030 len=18599 cov=19.2 corr=0 origname=NODE_30_length_18599_cov_19.157969_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	4	Contig	contig00003 len=544043 cov=33.6 corr=0 origname=NODE_3_length_544043_cov_33.561145_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	5	Contig	contig00017 len=82506 cov=60.1 corr=0 origname=NODE_17_length_82506_cov_60.090229_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	6	Contig	contig00009 len=142917 cov=27.7 corr=0 origname=NODE_9_length_142917_cov_27.710134_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	7	Contig	contig00022 len=39081 cov=26.1 corr=0 origname=NODE_22_length_39081_cov_26.121733_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	8	Contig	contig00004 len=522362 cov=26.9 corr=0 origname=NODE_4_length_522362_cov_26.896966_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	9	Contig	contig00018 len=68098 cov=26.8 corr=0 origname=NODE_18_length_68098_cov_26.763208_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	10	Contig	contig00007 len=219896 cov=32.7 corr=0 origname=NODE_7_length_219896_cov_32.697046_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	11	Contig	contig00041 len=4611 cov=49.2 corr=0 origname=NODE_41_length_4611_cov_49.161240_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	12	Contig	contig00009 len=142917 cov=27.7 corr=0 origname=NODE_9_length_142917_cov_27.710134_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	13	Contig	contig00003 len=544043 cov=33.6 corr=0 origname=NODE_3_length_544043_cov_33.561145_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	14	Contig	contig00005 len=432733 cov=25.6 corr=1 origname=NODE_5_length_432733_cov_25.552722_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	15	Contig	contig00022 len=39081 cov=26.1 corr=0 origname=NODE_22_length_39081_cov_26.121733_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	16	Contig	contig00006 len=372944 cov=30.9 corr=0 origname=NODE_6_length_372944_cov_30.907024_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	17	Contig	contig00025 len=33584 cov=26.6 corr=0 origname=NODE_25_length_33584_cov_26.587022_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	18	Contig	contig00009 len=142917 cov=27.7 corr=0 origname=NODE_9_length_142917_cov_27.710134_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	19	Contig	contig00004 len=522362 cov=26.9 corr=0 origname=NODE_4_length_522362_cov_26.896966_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	20	Contig	contig00026 len=24868 cov=29.1 corr=0 origname=NODE_26_length_24868_cov_29.102825_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	21	Contig	contig00014 len=110138 cov=31.1 corr=0 origname=NODE_14_length_110138_cov_31.126969_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	22	Contig	contig00030 len=18599 cov=19.2 corr=0 origname=NODE_30_length_18599_cov_19.157969_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	23	Contig	contig00030 len=18599 cov=19.2 corr=0 origname=NODE_30_length_18599_cov_19.157969_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	24	Contig	contig00030 len=18599 cov=19.2 corr=0 origname=NODE_30_length_18599_cov_19.157969_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	25	Contig	contig00012 len=113627 cov=32.9 corr=0 origname=NODE_12_length_113627_cov_32.880264_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	26	Contig	contig00001 len=596518 cov=30.5 corr=0 origname=NODE_1_length_596518_cov_30.469797_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	27	Contig	contig00020 len=41755 cov=26.1 corr=0 origname=NODE_20_length_41755_cov_26.138969_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	28	Contig	contig00034 len=11398 cov=28.4 corr=0 origname=NODE_34_length_11398_cov_28.361636_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	29	Contig	contig00034 len=11398 cov=28.4 corr=0 origname=NODE_34_length_11398_cov_28.361636_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	30	Contig	contig00029 len=18622 cov=25.2 corr=0 origname=NODE_29_length_18622_cov_25.245958_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	31	Contig	contig00041 len=4611 cov=49.2 corr=0 origname=NODE_41_length_4611_cov_49.161240_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	32	Contig	contig00004 len=522362 cov=26.9 corr=0 origname=NODE_4_length_522362_cov_26.896966_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	33	Contig	contig00006 len=372944 cov=30.9 corr=0 origname=NODE_6_length_372944_cov_30.907024_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	34	Contig	contig00011 len=117514 cov=33.5 corr=0 origname=NODE_11_length_117514_cov_33.532393_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	35	Contig	contig00015 len=107353 cov=32.2 corr=0 origname=NODE_15_length_107353_cov_32.245441_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	36	Contig	contig00018 len=68098 cov=26.8 corr=0 origname=NODE_18_length_68098_cov_26.763208_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	37	Contig	contig00002 len=581724 cov=29.3 corr=0 origname=NODE_2_length_581724_cov_29.330354_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	38	Contig	contig00002 len=581724 cov=29.3 corr=0 origname=NODE_2_length_581724_cov_29.330354_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	39	Contig	contig00002 len=581724 cov=29.3 corr=0 origname=NODE_2_length_581724_cov_29.330354_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	40	Contig	contig00002 len=581724 cov=29.3 corr=0 origname=NODE_2_length_581724_cov_29.330354_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	41	Contig	contig00002 len=581724 cov=29.3 corr=0 origname=NODE_2_length_581724_cov_29.330354_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	42	Contig	contig00014 len=110138 cov=31.1 corr=0 origname=NODE_14_length_110138_cov_31.126969_pilon sw=shovill-spades/1.1.0 date=20250331
+observed	virulencefinder	virulencefinder_shovill.tsv	1	Position in contig	36778..38433
+observed	virulencefinder	virulencefinder_shovill.tsv	2	Position in contig	21286..22107
+observed	virulencefinder	virulencefinder_shovill.tsv	3	Position in contig	2228..2467
+observed	virulencefinder	virulencefinder_shovill.tsv	4	Position in contig	316009..317991
+observed	virulencefinder	virulencefinder_shovill.tsv	5	Position in contig	20681..22561
+observed	virulencefinder	virulencefinder_shovill.tsv	6	Position in contig	102407..112027
+observed	virulencefinder	virulencefinder_shovill.tsv	7	Position in contig	4426..7470
+observed	virulencefinder	virulencefinder_shovill.tsv	8	Position in contig	364997..365455
+observed	virulencefinder	virulencefinder_shovill.tsv	9	Position in contig	49596..53809
+observed	virulencefinder	virulencefinder_shovill.tsv	10	Position in contig	160136..160624
+observed	virulencefinder	virulencefinder_shovill.tsv	11	Position in contig	559..1254
+observed	virulencefinder	virulencefinder_shovill.tsv	12	Position in contig	45253..47274
+observed	virulencefinder	virulencefinder_shovill.tsv	13	Position in contig	297739..299139
+observed	virulencefinder	virulencefinder_shovill.tsv	14	Position in contig	402099..403499
+observed	virulencefinder	virulencefinder_shovill.tsv	15	Position in contig	12067..15141
+observed	virulencefinder	virulencefinder_shovill.tsv	16	Position in contig	4843..5583
+observed	virulencefinder	virulencefinder_shovill.tsv	17	Position in contig	307..2484
+observed	virulencefinder	virulencefinder_shovill.tsv	18	Position in contig	25957..32064
+observed	virulencefinder	virulencefinder_shovill.tsv	19	Position in contig	253443..253784
+observed	virulencefinder	virulencefinder_shovill.tsv	20	Position in contig	6799..7947
+observed	virulencefinder	virulencefinder_shovill.tsv	21	Position in contig	1395..2171
+observed	virulencefinder	virulencefinder_shovill.tsv	22	Position in contig	10520..10813
+observed	virulencefinder	virulencefinder_shovill.tsv	23	Position in contig	11085..12635
+observed	virulencefinder	virulencefinder_shovill.tsv	24	Position in contig	14515..16620
+observed	virulencefinder	virulencefinder_shovill.tsv	25	Position in contig	1..801
+observed	virulencefinder	virulencefinder_shovill.tsv	26	Position in contig	214056..215009
+observed	virulencefinder	virulencefinder_shovill.tsv	27	Position in contig	18028..18978
+observed	virulencefinder	virulencefinder_shovill.tsv	28	Position in contig	1358..1861
+observed	virulencefinder	virulencefinder_shovill.tsv	29	Position in contig	2568..5087
+observed	virulencefinder	virulencefinder_shovill.tsv	30	Position in contig	1095..5210
+observed	virulencefinder	virulencefinder_shovill.tsv	31	Position in contig	72..518
+observed	virulencefinder	virulencefinder_shovill.tsv	32	Position in contig	226678..227592
+observed	virulencefinder	virulencefinder_shovill.tsv	33	Position in contig	136818..137531
+observed	virulencefinder	virulencefinder_shovill.tsv	34	Position in contig	54412..55369
+observed	virulencefinder	virulencefinder_shovill.tsv	35	Position in contig	95104..96885
+observed	virulencefinder	virulencefinder_shovill.tsv	36	Position in contig	25764..29895
+observed	virulencefinder	virulencefinder_shovill.tsv	37	Position in contig	508998..510032
+observed	virulencefinder	virulencefinder_shovill.tsv	38	Position in contig	506502..508982
+observed	virulencefinder	virulencefinder_shovill.tsv	39	Position in contig	505812..506486
+observed	virulencefinder	virulencefinder_shovill.tsv	40	Position in contig	505189..505731
+observed	virulencefinder	virulencefinder_shovill.tsv	41	Position in contig	251154..251720
+observed	virulencefinder	virulencefinder_shovill.tsv	42	Position in contig	15159..19718
+observed	virulencefinder	virulencefinder_shovill.tsv	1	Protein function	
+observed	virulencefinder	virulencefinder_shovill.tsv	2	Protein function	
+observed	virulencefinder	virulencefinder_shovill.tsv	3	Protein function	  Colicin E1
+observed	virulencefinder	virulencefinder_shovill.tsv	4	Protein function	  Outer membrane hemin receptor
+observed	virulencefinder	virulencefinder_shovill.tsv	5	Protein function	  Colicin ib
+observed	virulencefinder	virulencefinder_shovill.tsv	6	Protein function	  Hybrid non-ribosomal peptide / polyketide megasynthase
+observed	virulencefinder	virulencefinder_shovill.tsv	7	Protein function	  Cytotoxic necrotizing factor 1
+observed	virulencefinder	virulencefinder_shovill.tsv	8	Protein function	 curlin major subunit CsgA
+observed	virulencefinder	virulencefinder_shovill.tsv	9	Protein function	 intimin-like adhesin FdeC
+observed	virulencefinder	virulencefinder_shovill.tsv	10	Protein function	   Type 1 fimbriae
+observed	virulencefinder	virulencefinder_shovill.tsv	11	Protein function	  S fimbrial/F1C minor subunit
+observed	virulencefinder	virulencefinder_shovill.tsv	12	Protein function	  Siderophore receptor
+observed	virulencefinder	virulencefinder_shovill.tsv	13	Protein function	  Glutamate decarboxylase
+observed	virulencefinder	virulencefinder_shovill.tsv	14	Protein function	  Glutamate decarboxylase
+observed	virulencefinder	virulencefinder_shovill.tsv	15	Protein function	  Hemolysin A
+observed	virulencefinder	virulencefinder_shovill.tsv	16	Protein function	  Heat-resistant agglutinin
+observed	virulencefinder	virulencefinder_shovill.tsv	17	Protein function	  Enterobactin siderophore receptor protein
+observed	virulencefinder	virulencefinder_shovill.tsv	18	Protein function	  High molecular weight protein 2 non-ribosomal peptide synthetase
+observed	virulencefinder	virulencefinder_shovill.tsv	19	Protein function	  Increased serum survival
+observed	virulencefinder	virulencefinder_shovill.tsv	20	Protein function	  Capsule polysaccharide export inner-membrane protein
+observed	virulencefinder	virulencefinder_shovill.tsv	21	Protein function	  Polysialic acid transport protein; Group 2 capsule
+observed	virulencefinder	virulencefinder_shovill.tsv	22	Protein function	  Microcin H47 part of colicin H
+observed	virulencefinder	virulencefinder_shovill.tsv	23	Protein function	  MchC protein
+observed	virulencefinder	virulencefinder_shovill.tsv	24	Protein function	  ABC transporter protein MchF
+observed	virulencefinder	virulencefinder_shovill.tsv	25	Protein function	  lipoprotein NlpI precursor
+observed	virulencefinder	virulencefinder_shovill.tsv	26	Protein function	  Outer membrane protease (protein protease 7)
+observed	virulencefinder	virulencefinder_shovill.tsv	27	Protein function	  Outer membrane protease (protein protease 7)
+observed	virulencefinder	virulencefinder_shovill.tsv	28	Protein function	  Major pilin subunit F12
+observed	virulencefinder	virulencefinder_shovill.tsv	29	Protein function	  Outer membrane usher P fimbriae
+observed	virulencefinder	virulencefinder_shovill.tsv	30	Protein function	  serine protease autotransporters of Enterobacteriaceae (SPATE)
+observed	virulencefinder	virulencefinder_shovill.tsv	31	Protein function	  S fimbrial/F1C minor subunit
+observed	virulencefinder	virulencefinder_shovill.tsv	32	Protein function	  Iron transport protein
+observed	virulencefinder	virulencefinder_shovill.tsv	33	Protein function	  Tellurium ion resistance protein
+observed	virulencefinder	virulencefinder_shovill.tsv	34	Protein function	  Tellurium ion resistance protein
+observed	virulencefinder	virulencefinder_shovill.tsv	35	Protein function	  Uropathogenic specific protein
+observed	virulencefinder	virulencefinder_shovill.tsv	36	Protein function	  serine protease autotransporters of Enterobacteriaceae (SPATE)
+observed	virulencefinder	virulencefinder_shovill.tsv	37	Protein function	  Outer membrane lipoprotein, YHD fimbriael cluster
+observed	virulencefinder	virulencefinder_shovill.tsv	38	Protein function	 Usher, YHD fimbriael cluster
+observed	virulencefinder	virulencefinder_shovill.tsv	39	Protein function	 Chaperone, YHD fimbriael cluster
+observed	virulencefinder	virulencefinder_shovill.tsv	40	Protein function	 Major pilin subunit, YHD fimbriael cluster
+observed	virulencefinder	virulencefinder_shovill.tsv	41	Protein function	  Fimbrial protein
+observed	virulencefinder	virulencefinder_shovill.tsv	42	Protein function	
+observed	virulencefinder	virulencefinder_shovill.tsv	1	Accession number	CP022686
+observed	virulencefinder	virulencefinder_shovill.tsv	2	Accession number	CP000468
+observed	virulencefinder	virulencefinder_shovill.tsv	3	Accession number	GG772217
+observed	virulencefinder	virulencefinder_shovill.tsv	4	Accession number	UFZT01000001
+observed	virulencefinder	virulencefinder_shovill.tsv	5	Accession number	HQ114281
+observed	virulencefinder	virulencefinder_shovill.tsv	6	Accession number	NZ_QLAC01000024
+observed	virulencefinder	virulencefinder_shovill.tsv	7	Accession number	AM261284
+observed	virulencefinder	virulencefinder_shovill.tsv	8	Accession number	CP069646
+observed	virulencefinder	virulencefinder_shovill.tsv	9	Accession number	AP010953
+observed	virulencefinder	virulencefinder_shovill.tsv	10	Accession number	
+observed	virulencefinder	virulencefinder_shovill.tsv	11	Accession number	CP010315
+observed	virulencefinder	virulencefinder_shovill.tsv	12	Accession number	UARZ01000018
+observed	virulencefinder	virulencefinder_shovill.tsv	13	Accession number	CP001671
+observed	virulencefinder	virulencefinder_shovill.tsv	14	Accession number	CP001671
+observed	virulencefinder	virulencefinder_shovill.tsv	15	Accession number	CP032936
+observed	virulencefinder	virulencefinder_shovill.tsv	16	Accession number	CP040456
+observed	virulencefinder	virulencefinder_shovill.tsv	17	Accession number	AE014075
+observed	virulencefinder	virulencefinder_shovill.tsv	18	Accession number	CP001671
+observed	virulencefinder	virulencefinder_shovill.tsv	19	Accession number	AE014075
+observed	virulencefinder	virulencefinder_shovill.tsv	20	Accession number	CP011134
+observed	virulencefinder	virulencefinder_shovill.tsv	21	Accession number	LR134208
+observed	virulencefinder	virulencefinder_shovill.tsv	22	Accession number	AE014075
+observed	virulencefinder	virulencefinder_shovill.tsv	23	Accession number	AE014075
+observed	virulencefinder	virulencefinder_shovill.tsv	24	Accession number	AE014075
+observed	virulencefinder	virulencefinder_shovill.tsv	25	Accession number	CP000243
+observed	virulencefinder	virulencefinder_shovill.tsv	26	Accession number	ACGN01000009
+observed	virulencefinder	virulencefinder_shovill.tsv	27	Accession number	NZ_PXZJ01000044
+observed	virulencefinder	virulencefinder_shovill.tsv	28	Accession number	AF247354
+observed	virulencefinder	virulencefinder_shovill.tsv	29	Accession number	LN874954
+observed	virulencefinder	virulencefinder_shovill.tsv	30	Accession number	AE014075
+observed	virulencefinder	virulencefinder_shovill.tsv	31	Accession number	UGFV01000001
+observed	virulencefinder	virulencefinder_shovill.tsv	32	Accession number	UCUV01000002
+observed	virulencefinder	virulencefinder_shovill.tsv	33	Accession number	CP000468
+observed	virulencefinder	virulencefinder_shovill.tsv	34	Accession number	MG591698
+observed	virulencefinder	virulencefinder_shovill.tsv	35	Accession number	FQSQ01000009
+observed	virulencefinder	virulencefinder_shovill.tsv	36	Accession number	AE014075
+observed	virulencefinder	virulencefinder_shovill.tsv	37	Accession number	CP042934
+observed	virulencefinder	virulencefinder_shovill.tsv	38	Accession number	CP042934
+observed	virulencefinder	virulencefinder_shovill.tsv	39	Accession number	CP042934
+observed	virulencefinder	virulencefinder_shovill.tsv	40	Accession number	CP042934
+observed	virulencefinder	virulencefinder_shovill.tsv	41	Accession number	UFZT01000001
+observed	virulencefinder	virulencefinder_shovill.tsv	42	Accession number	CP002729
+observed	serotypefinder	serotypefinder.tsv	1	Database	H_type
+observed	serotypefinder	serotypefinder.tsv	2	Database	O_type
+observed	serotypefinder	serotypefinder.tsv	3	Database	O_type
+observed	serotypefinder	serotypefinder.tsv	1	Gene	fliC
+observed	serotypefinder	serotypefinder.tsv	2	Gene	wzx
+observed	serotypefinder	serotypefinder.tsv	3	Gene	wzy
+observed	serotypefinder	serotypefinder.tsv	1	Serotype	H1
+observed	serotypefinder	serotypefinder.tsv	2	Serotype	O6
+observed	serotypefinder	serotypefinder.tsv	3	Serotype	O6
+observed	serotypefinder	serotypefinder.tsv	1	Identity	100.0
+observed	serotypefinder	serotypefinder.tsv	2	Identity	99.92
+observed	serotypefinder	serotypefinder.tsv	3	Identity	100.0
+observed	serotypefinder	serotypefinder.tsv	1	Template / HSP length	1788 / 1788
+observed	serotypefinder	serotypefinder.tsv	2	Template / HSP length	1257 / 1257
+observed	serotypefinder	serotypefinder.tsv	3	Template / HSP length	1344 / 1344
+observed	serotypefinder	serotypefinder.tsv	1	Contig	
+observed	serotypefinder	serotypefinder.tsv	2	Contig	
+observed	serotypefinder	serotypefinder.tsv	3	Contig	
+observed	serotypefinder	serotypefinder.tsv	1	Position in contig	NA..NA
+observed	serotypefinder	serotypefinder.tsv	2	Position in contig	NA..NA
+observed	serotypefinder	serotypefinder.tsv	3	Position in contig	NA..NA
+observed	serotypefinder	serotypefinder.tsv	1	Accession number	AB028471
+observed	serotypefinder	serotypefinder.tsv	2	Accession number	AJ426045
+observed	serotypefinder	serotypefinder.tsv	3	Accession number	AJ426423
+observed	kmeraligner_wrangler	kmeraligner_wrangler_ecoligenes.tsv	1	sample_id	ERR3528110
+observed	kmeraligner_wrangler	kmeraligner_wrangler_ecoligenes.tsv	1	organism	Escherichia coli
+observed	kmeraligner_wrangler	kmeraligner_wrangler_ecoligenes.tsv	1	stx	-
+observed	kmeraligner_wrangler	kmeraligner_wrangler_ecoligenes.tsv	1	wzx	Positive
+observed	kmeraligner_wrangler	kmeraligner_wrangler_ecoligenes.tsv	1	wzy	Positive
+observed	kmeraligner_wrangler	kmeraligner_wrangler_ecoligenes.tsv	1	wzt	Negative
+observed	kmeraligner_wrangler	kmeraligner_wrangler_ecoligenes.tsv	1	wzm	Negative
+observed	kmeraligner_wrangler	kmeraligner_wrangler_ecoligenes.tsv	1	fliC	Positive
+observed	kmeraligner_wrangler	kmeraligner_wrangler_ecoligenes.tsv	1	fli	Negative
+observed	kmeraligner_wrangler	kmeraligner_wrangler_ecoligenes.tsv	1	eae	Negative
+observed	kmeraligner_wrangler	kmeraligner_wrangler_ecoligenes.tsv	1	ehxA	Negative
+observed	kmeraligner_wrangler	kmeraligner_wrangler_ecoligenes.tsv	1	OH	O6;H1
+observed	kmeraligner_wrangler	kmeraligner_wrangler_ecoligenes.tsv	1	Other	-
+observed	kmeraligner_wrangler	kmeraligner_wrangler_ecoligenes.tsv	1	verbose	wzx_O6_1257_100.00_99.92_16.07;wzy_O6_1344_100.00_100.00_17.38;fliC_H1_1788_100.00_100.00_63.66
+observed	chtyper	chtyper_fumCH.tsv	1	#Template	fimH70
+observed	chtyper	chtyper_fumCH.tsv	2	#Template	fumC24
+observed	chtyper	chtyper_fumCH.tsv	1	Score	32280
+observed	chtyper	chtyper_fumCH.tsv	2	Score	21416
+observed	chtyper	chtyper_fumCH.tsv	1	Expected	7
+observed	chtyper	chtyper_fumCH.tsv	2	Expected	9
+observed	chtyper	chtyper_fumCH.tsv	1	Template_length	489
+observed	chtyper	chtyper_fumCH.tsv	2	Template_length	469
+observed	chtyper	chtyper_fumCH.tsv	1	Template_Identity	100.0
+observed	chtyper	chtyper_fumCH.tsv	2	Template_Identity	100.0
+observed	chtyper	chtyper_fumCH.tsv	1	Template_Coverage	100.0
+observed	chtyper	chtyper_fumCH.tsv	2	Template_Coverage	100.0
+observed	chtyper	chtyper_fumCH.tsv	1	Query_Identity	100.0
+observed	chtyper	chtyper_fumCH.tsv	2	Query_Identity	100.0
+observed	chtyper	chtyper_fumCH.tsv	1	Query_Coverage	100.0
+observed	chtyper	chtyper_fumCH.tsv	2	Query_Coverage	100.0
+observed	chtyper	chtyper_fumCH.tsv	1	Depth	65.88
+observed	chtyper	chtyper_fumCH.tsv	2	Depth	46.18
+observed	chtyper	chtyper_fumCH.tsv	1	q_value	32258.7
+observed	chtyper	chtyper_fumCH.tsv	2	q_value	21388.14
+observed	chtyper	chtyper_fumCH.tsv	1	p_value	1e-26
+observed	chtyper	chtyper_fumCH.tsv	2	p_value	1e-26
