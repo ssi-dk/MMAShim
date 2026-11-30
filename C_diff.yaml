@@ -36,4 +36,4 @@ bcftools:
 
 amrfinder:
     options: --organism 'Clostridioides_difficile'
-    assembler: spades
+    assembler: shovill
