@@ -1,0 +1,9 @@
+amrfinder:
+  options: --organism 'Salmonella'
+  assembler: shovill
+
+seqsero2: 
+  reads: True
+
+sistr:
+  assembler: shovill
