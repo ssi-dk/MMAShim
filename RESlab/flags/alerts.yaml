@@ -1,0 +1,12 @@
+# Email alerts if these are detected
+rmlst:
+ Klebsiella pneumoniae:
+   mlst:
+     - 23
+plasmidfinder:
+ - IncM2
+resfinder:
+ - ["blaOXA-48", "blaCTX-M-3"]
+ - ["IncN2", "blaNDM-1"]
+ - "blaNDM-7"
+ - "blaOXA-436"
