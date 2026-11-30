@@ -1,32 +1,67 @@
-# speices_configs of MMAseq for uGerm
-This repository aims at containing the species_configs for MMAseq, as required to be hosted on ugerm.
+# MMAShim
+MMAShim is a shim between MMASeq and uSymph. It abstracts the logic of running MMASeq
+away so uSymph can model it as unconditionally running an opaque shell command.
 
-To implement these configs for uGerm, assuming that `mmadeploy` have been executed with `deploy_dir` set to `/Path/2/deploy/` follow these instructions:
+The overall data flow is:
+* uSymph runs a species classifier, currently rMLST and writes it to the DB
+  as part of normal uSymph operation
+* To invoke MMASeq it makes a JSON file with some sample metadata and the rMLST
+  information.
+* Then invokes MMAShim pointing to that JSON file
+* MMAShim then selects the appropriate MMASeq workflow(s) to run, builds the
+  MMASeq inputs, and runs MMASeq via a subprocess. Then it parses MMASeq's
+  results and outputs them to a JSON
+* uSymph reads the JSON, does minimal validation and puts it in the DB.
+
+## Usage
+
 ```
-git clone https://github.com/ssi-dk/species_configs.git /Path/2/deploy/
-# Run MMAseq with the --custom flag
-mmaseq ... --custom
+MMAShim --input input.json --output result.json --outdir work/ \
+    --mmaseq-manifest /path/to/mmaseq/pixi.toml --deploy-dir /path/to/deploy [--threads 4]
 ```
 
-# Supplying lab info
-## RESlab configs
+`--outdir` must be missing or empty. It receives MMASeq's samplesheet, logs and output.
+
+Exit code 0 means `result.json` was written, including when MMASeq had nothing to run.
+Any other exit code is a failure, with the reason on stderr, and no `result.json`.
+
+## Input JSON
+
+See `example.json`. Every key is required.
+
+| Key | Type | Meaning |
+| --- | --- | --- |
+| `version` | `1` | Input schema version |
+| `supplying_lab` | string or null | Lab that supplied the sample |
+| `surveillance_id` | string or null | Sample's SurveillanceID |
+| `declared_organism` | string or null | Organism from the sample metadata, as free text |
+| `rMLST` | object or null | Bifrost's rMLST call: `match`, `rank` (string or null) and `percentage` (strings) |
+| `read_paths` | two strings | Absolute paths of the paired-end FASTQ files |
+| `assembly_path` | string | Absolute path of the assembly |
+
+The rMLST call is only trusted when its percentage exceeds 80 and its rank, if given, is `Species`.
+
+## Result JSON
+
+```json
+{
+  "version": 1,
+  "status": "completed",
+  "reason": null,
+  "configs": [{"role": "observed", "config": "K_pneumoniae.yaml"}],
+  "results": [{"key": "plasmidfinder_3_plasmid", "value": "IncFIB(K)*"}]
+}
 ```
-# For all samples with VRE in their names
-VRE.yaml
-# For all samples with ESBL in their names
-ESBL.yaml
-# For all samples with AMA or CPO in their names
-K_oxytoca.yaml
-K_pneuomniae.yaml
-AMA.yaml # If the Genus is not Klebsiella (Might expand i the future)
-```
-## FBI
-```
-C_difficile.yaml
-E_coli.yaml
-Salmonella.yaml
-```
-## Sequencing unit
-```
-N_meningitidis.yaml
-```
+
+`status` is `completed`, or `not_applicable` with a `reason` when no config applies.
+Keys from the declared organism's config are prefixed with `declared_`. Keys are unique.
+
+## Installation
+
+Install from this GitHub. Only install from released tags.
+
+## Releasing
+
+Bump `version` in `pyproject.toml`, then publish a GitHub release tagged `v<version>`.
+The `release.yml` workflow checks the tag matches the version, builds the sdist and
+wheel, and attaches them to the release.
