@@ -1,0 +1,8 @@
+amrfinder:
+  options: --organism 'Escherichia'
+  assembler: shovill
+
+kmeraligner_wrangler:
+    options: --organism 'Escherichia coli'
+    database: ecoligenes
+    reads: True
