@@ -64,7 +64,14 @@ def test_completed_run_writes_parsed_results(
     code, output = run_cli(tmp_path, input_data, deployment)
 
     assert code == 0
-    assert fake.commands[0][:5] == ["pixi", "run", "--manifest-path", deployment[1], "mmaseq"]
+    assert fake.commands[0][:6] == [
+        "pixi",
+        "run",
+        "--as-is",
+        "--manifest-path",
+        deployment[1],
+        "mmaseq",
+    ]
     assert fake.commands[0][-2:] == ["--latency_wait", "180"]
     assert fake.samplesheets[0][1].split("\t")[0] == "observed"
     assert fake.samplesheets[0][1].endswith("\tK_pneumoniae.yaml")
