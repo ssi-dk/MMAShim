@@ -18,7 +18,7 @@ ESBL.yaml
 # For all samples with AMA or CPO in their names
 K_oxytoca.yaml
 K_pneuomniae.yaml
-AMA.yaml # If the species is not Klebsiella (Might expand i the future)
+AMA.yaml # If the Genus is not Klebsiella (Might expand i the future)
 ```
 ## FBI
 ```
