@@ -2,7 +2,8 @@ plasmidfinder:
   options: "-l 80 -t 80"
   assembler: shovill
 
-assembler: shovill
+virulencefinder:
+    assembler: shovill
 
 blastn:
   options: "-perc_identity 99.0"
