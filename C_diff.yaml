@@ -33,3 +33,7 @@ bcftools:
     view: -v indels -i 'INFO/DP>10'
     ignore: True
     reads: True
+
+amrfinder:
+    options: --organism 'Clostridioides_difficile'
+    assembler: spades
