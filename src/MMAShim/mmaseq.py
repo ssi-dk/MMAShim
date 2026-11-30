@@ -82,6 +82,9 @@ def build_command(
     return [
         "pixi",
         "run",
+        # MMASeq is installed manually, so run its environment exactly as installed:
+        # do not update the lockfile or install anything at run time.
+        "--as-is",
         "--manifest-path",
         str(deployment.manifest.resolve()),
         "mmaseq",
