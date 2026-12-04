@@ -174,23 +174,26 @@ def select_observed_config(shim_input: ShimInput) -> MMAConfig | NotApplicable:
     """Choose the config from the sample's lab, surveillance ID and rMLST species."""
     lab = shim_input.supplying_lab
 
-    # Catch RESlab samples regardless of case typos
-    if lab.lower() == RES_LAB.lower():
-        # RESlab samples are dispatched on the surveillance program encoded in the
-        # SurveillanceID prefix. Only some programs also depend on species.
-        surveillance_id = shim_input.surveillance_id
-        if surveillance_id is None:
-            return NotApplicable("RESlab sample has no surveillance ID")
-        for prefix, config in RES_PREFIX_TO_CONFIG.items():
-            if surveillance_id.startswith(prefix):
-                return config
-
-        if surveillance_id.startswith(RES_SPECIES_DEPENDENT_PREFIXES):
-            species = require_trusted_species(shim_input.rmlst)
-            return RES_SPECIES_TO_CONFIG.get(species, MMAConfig.AMA)
-        return NotApplicable(
-            f"No SSP pipeline configured for RESlab SurveillanceID {surveillance_id!r}"
-        )
+    # Ensure lab is defined and check supplying lab species definitions
+    if type(lab) == "str":
+        
+        # Catch RESlab samples regardless of case typos
+        if lab.lower() == RES_LAB.lower():
+            # RESlab samples are dispatched on the surveillance program encoded in the
+            # SurveillanceID prefix. Only some programs also depend on species.
+            surveillance_id = shim_input.surveillance_id
+            if surveillance_id is None:
+                return NotApplicable("RESlab sample has no surveillance ID")
+            for prefix, config in RES_PREFIX_TO_CONFIG.items():
+                if surveillance_id.startswith(prefix):
+                    return config
+    
+            if surveillance_id.startswith(RES_SPECIES_DEPENDENT_PREFIXES):
+                species = require_trusted_species(shim_input.rmlst)
+                return RES_SPECIES_TO_CONFIG.get(species, MMAConfig.AMA)
+            return NotApplicable(
+                f"No SSP pipeline configured for RESlab SurveillanceID {surveillance_id!r}"
+            )
 
     # Other labs get the species' own config, if one exists
     species = require_trusted_species(shim_input.rmlst)
