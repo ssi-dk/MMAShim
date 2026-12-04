@@ -175,7 +175,7 @@ def select_observed_config(shim_input: ShimInput) -> MMAConfig | NotApplicable:
     lab = shim_input.supplying_lab
 
     # Ensure lab is defined and check supplying lab species definitions
-    if type(lab) == "str":
+    if lab is not None:
         
         # Catch RESlab samples regardless of case typos
         if lab.lower() == RES_LAB.lower():
