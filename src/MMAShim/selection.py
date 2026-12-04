@@ -174,7 +174,8 @@ def select_observed_config(shim_input: ShimInput) -> MMAConfig | NotApplicable:
     """Choose the config from the sample's lab, surveillance ID and rMLST species."""
     lab = shim_input.supplying_lab
 
-    if lab == RES_LAB:
+    # Catch RESlab samples regardless of case typos
+    if lab.lower() == RES_LAB.lower():
         # RESlab samples are dispatched on the surveillance program encoded in the
         # SurveillanceID prefix. Only some programs also depend on species.
         surveillance_id = shim_input.surveillance_id
