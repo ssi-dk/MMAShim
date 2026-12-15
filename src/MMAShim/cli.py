@@ -25,7 +25,11 @@ __all__ = ["OUTPUT_VERSION", "main", "run"]
 logger = logging.getLogger(__name__)
 
 # The output schema version this shim writes
-OUTPUT_VERSION = 1
+OUTPUT_VERSION = 2
+
+# Prefix of the result keys that describe the run itself, rather than MMASeq's hits.
+# No MMASeq tool key starts with it, so the two cannot collide.
+METADATA_KEY_PREFIX = "mmashim_"
 
 
 # Outcome of a run, reported in the result JSON
@@ -130,13 +134,27 @@ def write_output(
     results: Sequence[tuple[str, str]],
 ) -> None:
     """Write the result JSON atomically, so a reader never sees a partial file."""
+    all_results = [*metadata_results(status, reason, runs), *results]
     document: dict[str, Any] = {
         "version": OUTPUT_VERSION,
         "status": status,
         "reason": reason,
         "configs": [{"role": r.role.value, "config": r.config.value} for r in runs],
-        "results": [{"key": key, "value": value} for key, value in results],
+        "results": [{"key": key, "value": value} for key, value in all_results],
     }
     temporary = path.with_name(f".{path.name}.tmp")
     temporary.write_text(json.dumps(document, indent=2) + "\n", encoding="utf-8")
     os.replace(temporary, path)
+
+
+def metadata_results(
+    status: Status, reason: str | None, runs: Sequence[ConfigRun]
+) -> list[tuple[str, str]]:
+    """Results describing the run itself. uSymph stores only the results, so the
+    status, reason and configs are repeated here for consumers of uSymph's database."""
+    result = [(f"{METADATA_KEY_PREFIX}status", status.value)]
+    if reason is not None:
+        result.append((f"{METADATA_KEY_PREFIX}reason", reason))
+    for r in runs:
+        result.append((f"{METADATA_KEY_PREFIX}config_{r.role.value}", r.config.value))
+    return result

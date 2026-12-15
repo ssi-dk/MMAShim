@@ -13,7 +13,7 @@ TABLE_PATH = Path("/mmaseq_out/MMAseq_long.tsv")
 ERR3528110_TABLE = Path(__file__).parent / "fixtures" / "ERR3528110_MMAseq_long.tsv"
 
 PLASMIDFINDER_FILE = "plasmidfinder_UnkwnAsmblr.tsv"
-# BLASTN_FILE = "blastn_OXAndm_UnkwnAsmblr.tsv"
+BLASTN_FILE = "blastn_OXAndm_UnkwnAsmblr.tsv"
 CHTYPER_FILE = "chtyper_fumCH.tsv"
 KLEBORATE_FILE = "klebsiella_pneumo_complex_hAMRonization_output.txt"
 KLEBORATE_SUMMARY_FILE = "klebsiella_pneumo_complex_output.txt"
@@ -51,34 +51,37 @@ PLASMIDFINDER_COL = {
     "Accession number": "KU674895",
 }
 
-# blastn parsing is temporarily disabled, see test_tools_ssp_parse's blastn tests
-# # MMASeq does not yet output slen for blastn, so it is added here. Real subject
-# # length is at least 143, as other hits from the same sample extend that far.
-# BLASTN_FORWARD_PARTIAL = {
-#     "qseqid": "contig00008",
-#     "sseqid": "Eh0003_OXA-48_right_insert",
-#     "pident": "100.0",
-#     "length": "80",
-#     "mismatch": "0",
-#     "gapopen": "0",
-#     "qstart": "1",
-#     "qend": "80",
-#     "sstart": "63",
-#     "send": "142",
-#     "evalue": "2.78e-37",
-#     "bitscore": "148.0",
-#     "slen": "143",
-# }
-# BLASTN_REVERSE_PARTIAL = BLASTN_FORWARD_PARTIAL | {
-#     "qseqid": "contig00021",
-#     "length": "38",
-#     "qstart": "96669",
-#     "qend": "96706",
-#     "sstart": "141",
-#     "send": "104",
-#     "evalue": "2.6e-14",
-#     "bitscore": "71.3",
-# }
+# These blastn rows predate MMASeq reporting qlen, nident and slen, so those are made
+# up. The real subject length is at least 143, as other hits of the sample extend that far.
+BLASTN_FORWARD_PARTIAL = {
+    "qseqid": "contig00008",
+    "sseqid": "Eh0003_OXA-48_right_insert",
+    "pident": "100.0",
+    "qlen": "4021",
+    "nident": "80",
+    "slen": "143",
+    "length": "80",
+    "mismatch": "0",
+    "gapopen": "0",
+    "qstart": "1",
+    "qend": "80",
+    "sstart": "63",
+    "send": "142",
+    "evalue": "2.78e-37",
+    "bitscore": "148.0",
+}
+BLASTN_REVERSE_PARTIAL = BLASTN_FORWARD_PARTIAL | {
+    "qseqid": "contig00021",
+    "qlen": "120345",
+    "nident": "38",
+    "length": "38",
+    "qstart": "96669",
+    "qend": "96706",
+    "sstart": "141",
+    "send": "104",
+    "evalue": "2.6e-14",
+    "bitscore": "71.3",
+}
 
 KMA_VANA_PARTIAL = {
     "#Template": "VanA_1",
@@ -290,8 +293,9 @@ def test_kleborate_ignores_summary_files(filename: str) -> None:
     assert parse([("kleborate", filename, 1, {"species": "Klebsiella"})]) == []
 
 
-def test_plasmidfinder_marks_imprecise_hit_and_drops_low_confidence_hit() -> None:
-    # Hits below 98% identity are starred, and hits below 90% are dropped.
+def test_plasmidfinder_keeps_imprecise_hit_unmarked_and_drops_low_confidence_hit() -> None:
+    # Hits below 90% are dropped. Hits below 98% identity are kept as they are:
+    # marking them is left to MMAparse.
     # The second record is modified from real output to fall below 90%
     results = dict(
         parse(
@@ -307,7 +311,7 @@ def test_plasmidfinder_marks_imprecise_hit_and_drops_low_confidence_hit() -> Non
         )
     )
 
-    assert results["plasmidfinder_3_plasmid"] == "IncFII(pKP91)*"
+    assert results["plasmidfinder_3_plasmid"] == "IncFII(pKP91)"
     assert results["plasmidfinder_3_template_coverage"] == "0.9957"
     assert "plasmidfinder_4_plasmid" not in results
 
@@ -324,7 +328,7 @@ def test_plasmidfinder_relaxes_thresholds_for_col_plasmids() -> None:
         )
     )
 
-    assert results["plasmidfinder_1_plasmid"] == "Col(pHAD28)*"
+    assert results["plasmidfinder_1_plasmid"] == "Col(pHAD28)"
     assert "plasmidfinder_2_plasmid" not in results
 
 
@@ -344,31 +348,73 @@ def test_plasmidfinder_preserves_hits_without_contigs(contig: str) -> None:
     assert results["plasmidfinder_1_query_contig"] == "NA"
 
 
-# blastn parsing is temporarily disabled in ssp_parse, as MMASeq's blastn output is malformed.
-# TODO: Re-enable these tests together with the blastn parser.
-# def test_blastn_drops_partial_hits_and_accepts_full_reverse_strand_hit() -> None:
-#     # The full-length hit is synthetic: the real sample only had partial hits
-#     full_reverse = BLASTN_REVERSE_PARTIAL | {"sstart": "143", "send": "1", "length": "143"}
-#     results = parse(
-#         [
-#             ("blastn", BLASTN_FILE, 1, BLASTN_FORWARD_PARTIAL),
-#             ("blastn", BLASTN_FILE, 2, BLASTN_REVERSE_PARTIAL),
-#             ("blastn", BLASTN_FILE, 3, full_reverse),
-#         ]
-#     )
-#
-#     # Keys are prefixed blastn_ so they cannot collide with plasmidfinder's
-#     assert results == [
-#         ("blastn_3_identity", "1.0000"),
-#         ("blastn_3_template_coverage", "1.0000"),
-#         ("blastn_3_query_id", "contig00021"),
-#         ("blastn_3_template_id", "Eh0003_OXA-48_right_insert"),
-#     ]
-#
-#
-# def test_blastn_rejects_zero_subject_length() -> None:
-#     with pytest.raises(BadDataError, match="row 1.*'slen'"):
-#         parse([("blastn", BLASTN_FILE, 1, BLASTN_FORWARD_PARTIAL | {"slen": "0"})])
+def test_blastn_drops_partial_hits_and_accepts_full_hits_on_both_strands() -> None:
+    # The full-length hits are synthetic: the real sample only had partial hits
+    full_forward = BLASTN_FORWARD_PARTIAL | {"sstart": "1", "send": "143", "length": "143"}
+    full_reverse = BLASTN_REVERSE_PARTIAL | {"sstart": "143", "send": "1", "length": "143"}
+    results = parse(
+        [
+            ("blastn", BLASTN_FILE, 1, BLASTN_FORWARD_PARTIAL),
+            ("blastn", BLASTN_FILE, 2, BLASTN_REVERSE_PARTIAL),
+            ("blastn", BLASTN_FILE, 3, full_reverse),
+            ("blastn", BLASTN_FILE, 4, full_forward),
+        ]
+    )
+
+    # Keys are prefixed blastn_ so they cannot collide with plasmidfinder's
+    assert results == [
+        ("blastn_3_identity", "1.0000"),
+        ("blastn_3_template_coverage", "1.0000"),
+        ("blastn_3_query_id", "contig00021"),
+        ("blastn_3_template_id", "Eh0003_OXA-48_right_insert"),
+        ("blastn_4_identity", "1.0000"),
+        ("blastn_4_template_coverage", "1.0000"),
+        ("blastn_4_query_id", "contig00008"),
+        ("blastn_4_template_id", "Eh0003_OXA-48_right_insert"),
+    ]
+
+
+def test_blastn_requires_near_perfect_hits() -> None:
+    full = BLASTN_FORWARD_PARTIAL | {"sstart": "1", "send": "143", "length": "143"}
+    results = dict(
+        parse(
+            [
+                # Identity just at, and just below, the threshold
+                ("blastn", BLASTN_FILE, 1, full | {"pident": "99.0"}),
+                ("blastn", BLASTN_FILE, 2, full | {"pident": "98.9"}),
+                # 142 of 143 bases is above the coverage threshold, 141 is below
+                ("blastn", BLASTN_FILE, 3, full | {"send": "142"}),
+                ("blastn", BLASTN_FILE, 4, full | {"send": "141"}),
+            ]
+        )
+    )
+
+    assert results["blastn_1_identity"] == "0.9900"
+    assert results["blastn_3_template_coverage"] == "0.9930"
+    assert not any(key.startswith(("blastn_2_", "blastn_4_")) for key in results)
+
+
+@pytest.mark.parametrize(
+    ("file_name", "record", "message"),
+    [
+        (BLASTN_FILE, BLASTN_FORWARD_PARTIAL | {"slen": "0"}, "row 1.*'slen'.*at least 1"),
+        (BLASTN_FILE, BLASTN_FORWARD_PARTIAL | {"sstart": "x"}, "row 1.*'sstart'.*integer"),
+        (BLASTN_FILE, BLASTN_FORWARD_PARTIAL | {"pident": "x"}, "row 1.*'pident'.*number"),
+        # MMASeq used to omit slen, without which coverage cannot be computed
+        (
+            BLASTN_FILE,
+            {k: v for k, v in BLASTN_FORWARD_PARTIAL.items() if k != "slen"},
+            "row 1.*missing.*'slen'",
+        ),
+        # Only the OXAndm database is parsed
+        ("blastn_other_UnkwnAsmblr.tsv", BLASTN_FORWARD_PARTIAL, "expects only file"),
+    ],
+)
+def test_blastn_rejects_malformed_records(
+    file_name: str, record: dict[str, str], message: str
+) -> None:
+    with pytest.raises(BadDataError, match=message):
+        parse([("blastn", file_name, 1, record)])
 
 
 def test_kmeraligner_distinguishes_operon_file_and_ignores_other_databases() -> None:
@@ -385,7 +431,7 @@ def test_kmeraligner_distinguishes_operon_file_and_ignores_other_databases() -> 
         ("kma_2_template", "VanA_2"),
         ("kma_2_identity", "0.9990"),
         ("kma_2_template_coverage", "1.0000"),
-        ("kma_operon_2_template", "VanPt2_4*"),
+        ("kma_operon_2_template", "VanPt2_4"),
         ("kma_operon_2_identity", "0.9176"),
         ("kma_operon_2_template_coverage", "1.0000"),
     ]
