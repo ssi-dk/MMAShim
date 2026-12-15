@@ -76,11 +76,16 @@ def test_completed_run_writes_parsed_results(
     assert fake.samplesheets[0][1].split("\t")[0] == "observed"
     assert fake.samplesheets[0][1].endswith("\tK_pneumoniae.yaml")
     result = json.loads(output.read_text())
-    assert result["version"] == 1
+    assert result["version"] == 2
     assert result["status"] == "completed"
     assert result["reason"] is None
     assert result["configs"] == [{"role": "observed", "config": "K_pneumoniae.yaml"}]
-    assert result["results"][0] == {"key": "chtyper_1_template", "value": "fimH70"}
+    # The run's metadata comes first, as results, since uSymph only stores the results
+    assert result["results"][:3] == [
+        {"key": "mmashim_status", "value": "completed"},
+        {"key": "mmashim_config_observed", "value": "K_pneumoniae.yaml"},
+        {"key": "chtyper_1_template", "value": "fimH70"},
+    ]
     assert (tmp_path / "out" / "mmaseq.stderr.log").is_file()
 
 
@@ -98,6 +103,9 @@ def test_both_roles_run_in_one_call_with_prefixed_declared_keys(
     keys = [r["key"] for r in json.loads(output.read_text())["results"]]
     assert "chtyper_1_template" in keys
     assert "declared_chtyper_1_template" in keys
+    assert "mmashim_config_observed" in keys
+    assert "mmashim_config_declared" in keys
+    assert len(keys) == len(set(keys))
 
 
 def test_not_applicable_is_a_successful_noop(
@@ -114,7 +122,11 @@ def test_not_applicable_is_a_successful_noop(
     result = json.loads(output.read_text())
     assert result["status"] == "not_applicable"
     assert "yersinia pestis" in result["reason"]
-    assert result["configs"] == result["results"] == []
+    assert result["configs"] == []
+    assert result["results"] == [
+        {"key": "mmashim_status", "value": "not_applicable"},
+        {"key": "mmashim_reason", "value": result["reason"]},
+    ]
 
 
 @pytest.mark.parametrize(

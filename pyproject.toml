@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "MMAShim"
-version = "0.1.0"
+version = "0.2.0"
 description = "Shim between uSymph and MMASeq: selects species configs, runs MMASeq and post-processes its results"
 readme = "README.md"
 license = "MIT"

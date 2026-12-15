@@ -1,7 +1,8 @@
 """Parsing of MMASeq's long output table into result key/value pairs.
 
-The rules are highly idiosyncratic and are derived from the format that the data
-consumers want it in.
+The rules are highly idiosyncratic. This module only decides which hits are kept, and
+keeps them losslessly: presentation, such as marking imprecise hits, is left to the
+consumers of the results (MMAparse). See the README for the result key format.
 """
 
 import re
@@ -125,10 +126,8 @@ def dispatch_module(
 ) -> list[tuple[str, str]]:
     if module == "plasmidfinder":
         return parse_plasmidfinder(file_name, row, record)
-    # blastn is skipped because MMASeq incorrectly omits the slen column from its output,
-    # which parse_blastn needs to compute template coverage. It should be fixed upstream.
-    # elif module == "blastn":
-    #     return parse_blastn(file_name, row, record)
+    elif module == "blastn":
+        return parse_blastn(file_name, row, record)
     # elif module == "lrefinder":
     #     return parse_lrefinder(file_name, row, record)
     elif module == "kmeraligner":
@@ -193,11 +192,6 @@ def parse_plasmidfinder(file_name: str, row: int, record: dict[str, str]) -> lis
     # A low-confidence hit may be reported by plasmidfinder, but we can't use it
     if min(scov, identity) < min_identity_scov:
         return []
-
-    # Mark imprecise hits by appending "*" to the hit plasmid name.
-    # Bizarre, but that is how the user wants it.
-    if identity < 0.98:
-        plasmid_name += "*"
 
     # The contig is given as its full FASTA header, e.g. "contig00068 len=3325 cov=7.5 ...",
     # but only the identifier before the first whitespace is of interest
@@ -283,9 +277,6 @@ def parse_kmeraligner(file_name: str, row: int, record: dict[str, str]) -> list[
     if min(identity, scov) < 0.9:
         return []
 
-    if min(identity, scov) < 0.98:
-        template = template + "*"
-
     return [
         (f"kma{operon_str}_{row}_template", template),
         (f"kma{operon_str}_{row}_identity", f"{identity:.4f}"),
@@ -310,9 +301,6 @@ def parse_chtyper(file_name: str, row: int, record: dict[str, str]) -> list[tupl
 
     if min(identity, scov) < 0.9:
         return []
-
-    if min(identity, scov) < 0.98:
-        template = template + "*"
 
     return [
         (f"chtyper_{row}_template", template),
@@ -354,9 +342,6 @@ def parse_kleborate(file_name: str, row: int, record: dict[str, str]) -> list[tu
 
     if min(identity, scov) < 0.9:
         return []
-
-    if min(identity, scov) < 0.98:
-        template = template + "*"
 
     result = [
         (f"kleborate_{row}_gene_symbol", template),
